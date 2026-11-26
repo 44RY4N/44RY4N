@@ -7,9 +7,9 @@
 
 ##  About Me
 
-Third-year Computer Science undergrad. I combine **front-end creativity with backend logic** to create apps that *work smart and scale clean*.
+Fourth-year Computer Science undergrad
 
-Currently diving deep into **Node.js, Express, modular backend architecture**, and **API design**, while continuing to explore **Three.js**, **modern frontend patterns**, and **AI logic** in web-based projects.
+Currently diving deep into **Node.js, Express, modular backend architecture**, and **API design**, while continuing to explore **Three.js**, **modern frontend patterns**,
 
 ---
 
@@ -51,14 +51,6 @@ UI & Interaction Design:
 * JSON Handling, Async/Await, Promises, Fetch API
 * VS Code, Live Server, Prettier, ESLint
 
-### 📈 Algorithms & AI:
-
-* DSA (Recursion, Graphs, Sorting, Pathfinding)
-* Optimization: PSO, Genetic Algorithm (Lunar Lander project)
-* Game AI: Minimax (Tic-Tac-Toe), State-based AI (Battleships)
-
----
-
 ##  Notable Projects
 
 ###  **Intours API** *(Backend Project)*
@@ -97,29 +89,9 @@ UI & Interaction Design:
 
 ---
 
-##  Learning Goals
-
-* Backend system design & API scalability
-* MongoDB integration & optimization
-* Authentication & authorization flows
-* Clean architecture patterns for full-stack apps
-
----
-
-##  Soft Skills
-
-*  **Fast Debugger** – Quick at tracing issues across UI & logic
-*  **Creative UI/UX Thinker** – Strong visual and interaction sense
-*  **Architectural Thinking** – Breaks problems into scalable systems
-*  **AI Logic Builder** – Built human-like AI logic for games
-   **Clean Coder** – Consistent structure, naming, and readability
-*  **Detail-Oriented** – Cares deeply about polish and usability
-
----
 
 ##  Stats & Highlights
 
-*  **Project Volume**: 10+ full projects live
 *  **Game AI Implemented**: 2 (Minimax + Heuristic AI)
 *  **3D + Animation**: Three.js, GSAP, WebGL basics
 
