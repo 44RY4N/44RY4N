@@ -44,12 +44,6 @@ UI & Interaction Design:
 * Modular CSS architecture
 * Accessibility & UX-focused validation
 
-###  Developer Workflow:
-
-* Git & GitHub (version control, branching, project setup)
-* NPM, Webpack (custom configs), ES6 Modules
-* JSON Handling, Async/Await, Promises, Fetch API
-* VS Code, Live Server, Prettier, ESLint
 
 ##  Notable Projects
 
