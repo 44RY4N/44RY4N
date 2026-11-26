@@ -1,11 +1,7 @@
 
 ---
 
-<p align="center">
-   BTech CSE Student @ IIIT Guwahati <br/>
-   Web Development, Creative UI/UX & Backend Engineering <br/>
-   Building smart, interactive, and scalable web experiences <br/>
-</p>
+
 
 ---
 
